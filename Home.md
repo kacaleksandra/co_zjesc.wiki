@@ -1,1 +1,1 @@
-Welcome to the co_zjesc wiki!
+Wiki ta zawiera dokumentację projektu "co zjeść?".
